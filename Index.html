@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CampusConnect | College Events</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+<header class="site-header">
+    <nav class="navbar container">
+        <a class="brand" href="#home">
+            <span class="brand-mark">C</span>
+            CampusConnect
+        </a>
+
+        <button class="menu-toggle" id="menuToggle">☰</button>
+
+        <div class="nav-links" id="navLinks">
+            <a href="#home">Home</a>
+            <a href="#events">Events</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+            <a class="nav-cta" href="#events">Explore Events ↗</a>
+        </div>
+    </nav>
+</header>
+
+<main>
+
+<!-- Home Section -->
+<section class="hero" id="home">
+    <div class="container hero-content">
+
+        <p class="eyebrow">YOUR CAMPUS. YOUR COMMUNITY.</p>
+
+        <h1>
+            Make your college<br>
+            <span>moments count.</span>
+        </h1>
+
+        <p class="hero-copy">
+            Find your next big experience.
+            Discover workshops, cultural celebrations,
+            competitions and more — all in one place.
+        </p>
+
+        <div class="hero-actions">
+            <a class="button button-primary" href="#events">
+                Discover Events →
+            </a>
+            <a class="text-link" href="#about">
+                How it works ↗
+            </a>
+        </div>
+
+        <div class="hero-stats">
+            <div>
+                <strong>25+</strong>
+                <small>Campus Events</small>
+            </div>
+
+            <div>
+                <strong>1200+</strong>
+                <small>Student Participants</small>
+            </div>
+
+            <div>
+                <strong>10+</strong>
+                <small>Student Clubs</small>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- Events Section -->
+<section class="section container" id="events">
+
+    <div class="section-heading">
+        <div>
+            <p class="eyebrow">WHAT'S HAPPENING</p>
+            <h2>Find your <span>next event.</span></h2>
+        </div>
+
+        <p class="section-intro">
+            Something for every interest.
+            Pick an event and register for it.
+        </p>
+    </div>
+
+    <div class="event-tools">
+
+        <label class="search-box">
+            <span>⌕</span>
+            <input type="search" id="searchInput"
+                   placeholder="Search events...">
+        </label>
+
+        <div class="filters">
+            <button class="filter-btn active" data-filter="All">
+                All Events
+            </button>
+
+            <button class="filter-btn" data-filter="Technical">
+                Technical
+            </button>
+
+            <button class="filter-btn" data-filter="Cultural">
+                Cultural
+            </button>
+
+            <button class="filter-btn" data-filter="Sports">
+                Sports
+            </button>
+        </div>
+
+    </div>
+
+    <div class="event-grid" id="eventGrid">
+
+        <article class="event-card"
+            data-category="Technical"
+            data-search="code sprint hackathon programming">
+
+            <div class="event-art art-code">
+                <span class="art-icon">⌘</span>
+                <span class="art-tag">TECHNICAL</span>
+            </div>
+
+            <div class="event-details">
+                <div class="event-meta">
+                    <span>NOV 18, 2026</span>
+                    <span>09:30 AM</span>
+                </div>
+
+                <h3>Code Sprint 2026</h3>
+
+                <p>
+                    A coding challenge to build, solve
+                    and innovate with your team.
+                </p>
+
+                <div class="card-bottom">
+                    <span>📍 Computer Lab</span>
+                    <button class="register-btn"
+                        data-event="Code Sprint 2026">
+                        Register ↗
+                    </button>
+                </div>
+            </div>
+        </article>
+
+        <article class="event-card"
+            data-category="Cultural"
+            data-search="rhythm fest music dance">
+
+            <div class="event-art art-rhythm">
+                <span class="art-icon">♫</span>
+                <span class="art-tag">CULTURAL</span>
+            </div>
+
+            <div class="event-details">
+                <div class="event-meta">
+                    <span>NOV 20, 2026</span>
+                    <span>04:00 PM</span>
+                </div>
+
+                <h3>Rhythm Fest</h3>
+
+                <p>
+                    An evening of music, dance and
+                    performances celebrating talent.
+                </p>
+
+                <div class="card-bottom">
+                    <span>📍 Open Air Stage</span>
+                    <button class="register-btn"
+                        data-event="Rhythm Fest">
+                        Register ↗
+                    </button>
+                </div>
+            </div>
+        </article>
+
+        <article class="event-card"
+            data-category="Sports"
+            data-search="victory league sports tournament">
+
+            <div class="event-art art-sports">
+                <span class="art-icon">🏆</span>
+                <span class="art-tag">SPORTS</span>
+            </div>
+
+            <div class="event-details">
+                <div class="event-meta">
+                    <span>NOV 22, 2026</span>
+                    <span>08:00 AM</span>
+                </div>
+
+                <h3>Victory League</h3>
+
+                <p>
+                    Compete in our inter-department
+                    sports meet.
+                </p>
+
+                <div class="card-bottom">
+                    <span>📍 College Ground</span>
+                    <button class="register-btn"
+                        data-event="Victory League">
+                        Register ↗
+                    </button>
+                </div>
+            </div>
+        </article>
+
+        <article class="event-card"
+            data-category="Technical"
+            data-search="design lab workshop innovation">
+
+            <div class="event-art art-design">
+                <span class="art-icon">✳</span>
+                <span class="art-tag">TECHNICAL</span>
+            </div>
+
+            <div class="event-details">
+                <div class="event-meta">
+                    <span>NOV 25, 2026</span>
+                    <span>10:00 AM</span>
+                </div>
+
+                <h3>Design Lab</h3>
+
+                <p>
+                    Turn your ideas into useful
+                    experiences in this workshop.
+                </p>
+
+                <div class="card-bottom">
+                    <span>📍 Seminar Hall</span>
+                    <button class="register-btn"
+                        data-event="Design Lab">
+                        Register ↗
+                    </button>
+                </div>
+            </div>
+        </article>
+
+        <article class="event-card"
+            data-category="Cultural"
+            data-search="campus canvas painting art">
+
+            <div class="event-art art-canvas">
+                <span class="art-icon">✎</span>
+                <span class="art-tag">CULTURAL</span>
+            </div>
+
+            <div class="event-details">
+                <div class="event-meta">
+                    <span>NOV 27, 2026</span>
+                    <span>11:00 AM</span>
+                </div>
+
+                <h3>Campus Canvas</h3>
+
+                <p>
+                    Explore student artwork and
+                    creative displays.
+                </p>
+
+                <div class="card-bottom">
+                    <span>📍 Main Auditorium</span>
+                    <button class="register-btn"
+                        data-event="Campus Canvas">
+                        Register ↗
+                    </button>
+                </div>
+            </div>
+        </article>
+
+        <article class="event-card"
+            data-category="Sports"
+            data-search="shuttle smash badminton">
+
+            <div class="event-art art-smash">
+                <span class="art-icon">🏸</span>
+                <span class="art-tag">SPORTS</span>
+            </div>
+
+            <div class="event-details">
+                <div class="event-meta">
+                    <span>NOV 29, 2026</span>
+                    <span>02:00 PM</span>
+                </div>
+
+                <h3>Shuttle Smash</h3>
+
+                <p>
+                    Show your skills and enjoy friendly
+                    badminton matches.
+                </p>
+
+                <div class="card-bottom">
+                    <span>📍 Indoor Stadium</span>
+                    <button class="register-btn"
+                        data-event="Shuttle Smash">
+                        Register ↗
+                    </button>
+                </div>
+            </div>
+        </article>
+
+    </div>
+
+    <p class="empty-state" id="emptyState" hidden>
+        No events found.
+    </p>
+
+</section>
+
+<!-- About Section -->
+<section class="about-section section" id="about">
+
+    <div class="container about-layout">
+
+        <div>
+            <p class="eyebrow">ONE CAMPUS. MANY POSSIBILITIES.</p>
+
+            <h2>
+                More than a calendar.<br>
+                <span>A campus connection.</span>
+            </h2>
+        </div>
+
+        <div class="about-copy">
+
+            <p>
+                CampusConnect makes it easy for students
+                to discover activities happening around
+                college. From learning new skills to
+                celebrating creativity, every event is
+                an opportunity to connect.
+            </p>
+
+            <div class="feature-list">
+
+                <div>
+                    <span>01</span>
+                    <p>
+                        <strong>Discover Easily</strong><br>
+                        Browse events by category.
+                    </p>
+                </div>
+
+                <div>
+                    <span>02</span>
+                    <p>
+                        <strong>Register Quickly</strong><br>
+                        Submit your details through the form.
+                    </p>
+                </div>
+
+                <div>
+                    <span>03</span>
+                    <p>
+                        <strong>Get Involved</strong><br>
+                        Meet people and take part in campus life.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- Contact Section -->
+<section class="cta-section container" id="contact">
+
+    <div>
+        <p class="eyebrow">DON'T MISS OUT</p>
+
+        <h2>
+            Your next favourite<br>
+            campus memory starts here.
+        </h2>
+    </div>
+
+    <a class="button button-light" href="#events">
+        Explore All Events ↗
+    </a>
+
+</section>
+
+</main>
+
+<!-- Footer -->
+<footer class="footer">
+
+    <div class="container footer-inner">
+
+        <a class="brand" href="#home">
+            <span class="brand-mark">C</span>
+            CampusConnect
+        </a>
+
+        <p>
+            Designed for campus life.
+            © <span id="year"></span> CampusConnect.
+        </p>
+
+        <a href="#home">Back to top ↑</a>
+
+    </div>
+
+</footer>
+
+<!-- Registration Popup -->
+<div class="modal" id="registerModal" aria-hidden="true">
+
+    <div class="modal-backdrop" data-close="true"></div>
+
+    <section class="modal-panel">
+
+        <button class="modal-close" id="modalClose">×</button>
+
+        <p class="eyebrow">SAVE YOUR SPOT</p>
+
+        <h2>Event Registration</h2>
+
+        <p class="modal-event" id="selectedEvent">
+            Selected Event
+        </p>
+
+        <form id="registrationForm">
+
+            <label>
+                Full Name
+                <input type="text" name="name"
+                       placeholder="Enter your name" required>
+            </label>
+
+            <label>
+                College Email
+                <input type="email" name="email"
+                       placeholder="Enter your email" required>
+            </label>
+
+            <label>
+                Department
+                <input type="text" name="department"
+                       placeholder="Enter your department" required>
+            </label>
+
+            <button class="button button-primary form-submit"
+                    type="submit">
+                Submit Registration →
+            </button>
+
+        </form>
+
+        <p class="form-message" id="formMessage"></p>
+
+    </section>
+
+</div>
+
+</body>
+</html>
